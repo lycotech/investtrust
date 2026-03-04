@@ -88,10 +88,10 @@ const milestones = [
   { year: "2004", event: "First institutional mandate awarded — pension fund mandate" },
   { year: "2008", event: "Successfully navigated the global financial crisis; zero client mandate defaults" },
   { year: "2012", event: "Launched Fixed Income Centre of Excellence" },
-  { year: "2016", event: "AUM crossed $1 billion milestone" },
+  { year: "2016", event: "AUM crossed ₦1 billion milestone" },
   { year: "2019", event: "Expanded to alternative investments and private credit" },
   { year: "2022", event: "Established dedicated ESG integration framework" },
-  { year: "2024", event: "AUM exceeded $4.2 billion across 40+ institutional clients" },
+  { year: "2024", event: "AUM exceeded ₦4.2 billion across 40+ institutional clients" },
 ];
 
 export default function AboutPage() {

@@ -63,14 +63,14 @@ export default function PrivacyPage() {
             <h2>6. Your Rights</h2>
             <p>
               Subject to applicable law, you may have rights to access, correct, delete, or restrict the processing
-              of your personal data. To exercise these rights, contact us at privacy@investtrustam.com.
+              of your personal data. To exercise these rights, contact us at info@invest-trustltd.com.
             </p>
 
             <h2>7. Contact</h2>
             <p>
-              For privacy-related enquiries, contact our Data Protection Officer at privacy@investtrustam.com or
-              write to: Data Protection Officer, Invest Trust Asset Management, One Financial Plaza, Suite 2800,
-              New York, NY 10004.
+              For privacy-related enquiries, contact our Data Protection Officer at info@invest-trustltd.com or
+              write to: Data Protection Officer, Invest-Trust Limited, 7a Babatunde Jose Street, off
+              Ademola Adetokunbo Street, Victoria Island, Lagos, Nigeria.
             </p>
           </div>
         </AnimatedSection>

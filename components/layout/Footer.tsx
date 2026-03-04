@@ -82,10 +82,25 @@ export function Footer() {
                 Contact
               </p>
               <p className="text-sm text-white/55 hover:text-white/80 transition-colors">
-                info@investtrustam.com
+                info@invest-trustltd.com
               </p>
               <p className="text-sm text-white/55">
-                +1 (800) 000-0000
+                (+234) 908 8971301
+              </p>
+              <p className="text-sm text-white/55">
+                invest-trustltd.com
+              </p>
+            </div>
+
+            {/* Office Address */}
+            <div className="mt-6 space-y-1">
+              <p className="text-xs text-white/35 uppercase tracking-wider font-semibold mb-3">
+                Office Address
+              </p>
+              <p className="text-sm text-white/55 leading-relaxed">
+                7a Babatunde Jose Street, off<br />
+                Ademola Adetokunbo Street,<br />
+                Victoria Island, Lagos.
               </p>
             </div>
           </div>
@@ -133,7 +148,7 @@ export function Footer() {
           </p>
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-3 border-t border-white/8">
             <p className="text-xs text-white/25">
-              © {new Date().getFullYear()} Invest Trust Asset Management Ltd. All rights reserved.
+              © Copyright 2021 Invest-Trust Limited. All rights Reserved.
             </p>
             <div className="flex items-center gap-5">
               {[

@@ -209,7 +209,7 @@ export default function HomePage() {
           <AnimatedGroup className="grid grid-cols-2 lg:grid-cols-4 gap-8 divide-x divide-white/10">
             {[
               { value: "25+", label: "Years of Experience", description: "Across market cycles" },
-              { value: "$4.2B+", label: "Assets Under Management", description: "Institutional capital" },
+              { value: "₦4.2B+", label: "Assets Under Management", description: "Institutional capital" },
               { value: "98%", label: "Client Retention Rate", description: "Long-term relationships" },
               { value: "40+", label: "Institutional Clients", description: "Global portfolio" },
             ].map((stat) => (

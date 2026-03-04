@@ -19,30 +19,12 @@ export const metadata: Metadata = {
 const officeLocations = [
   {
     city: "Headquarters",
-    address: "One Financial Plaza, Suite 2800",
-    cityState: "New York, NY 10004",
-    country: "United States",
-    phone: "+1 (212) 000-0000",
-    email: "info@investtrustam.com",
+    address: "7a Babatunde Jose Street, off",
+    cityState: "Ademola Adetokunbo Street, Victoria Island",
+    country: "Lagos, Nigeria",
+    phone: "(+234) 908 8971301",
+    email: "info@invest-trustltd.com",
     primary: true,
-  },
-  {
-    city: "London Office",
-    address: "30 St Mary Axe, Level 12",
-    cityState: "London, EC3A 8BF",
-    country: "United Kingdom",
-    phone: "+44 (20) 0000-0000",
-    email: "london@investtrustam.com",
-    primary: false,
-  },
-  {
-    city: "Dubai Office",
-    address: "DIFC Gate Village, Building 4",
-    cityState: "Dubai, UAE",
-    country: "United Arab Emirates",
-    phone: "+971 4 000 0000",
-    email: "dubai@investtrustam.com",
-    primary: false,
   },
 ];
 
@@ -168,7 +150,7 @@ export default function ContactPage() {
                     For institutional mandates, pension fund requirements, or large private client
                     inquiries, please contact us directly at{" "}
                     <span className="text-sovereign dark:text-sovereign-300 font-medium">
-                      institutional@investtrustam.com
+                      info@invest-trustltd.com
                     </span>
                   </p>
                 </div>

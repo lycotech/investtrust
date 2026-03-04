@@ -56,7 +56,7 @@ const meetingFormats = [
 ];
 
 const clientTypes = [
-  "High-net-worth individuals with assets above $5M",
+  "High-net-worth individuals with assets above ₦5M",
   "Family offices seeking independent investment management",
   "Pension funds and retirement plan sponsors",
   "Corporate treasuries and cash management",

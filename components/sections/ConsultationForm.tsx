@@ -14,15 +14,15 @@ const investmentAreas = [
 ];
 
 const assetRanges = [
-  "$1M – $5M",
-  "$5M – $25M",
-  "$25M – $100M",
-  "$100M – $500M",
-  "$500M+",
+  "₦1M – ₦5M",
+  "₦5M – ₦25M",
+  "₦25M – ₦100M",
+  "₦100M – ₦500M",
+  "₦500M+",
   "Prefer not to disclose",
 ];
 
-const meetingPreferences = ["Video Call", "Phone Call", "In-Person (New York)", "In-Person (London)", "In-Person (Dubai)"];
+const meetingPreferences = ["Video Call", "Phone Call", "In-Person (Victoria Island, Lagos)"];
 
 const timeSlots = [
   "Morning (9am – 12pm)",
