@@ -82,13 +82,13 @@ export function Footer() {
                 Contact
               </p>
               <p className="text-sm text-white/55 hover:text-white/80 transition-colors">
-                info@invest-trustltd.com
+                info@investtrustasset.com
               </p>
               <p className="text-sm text-white/55">
                 (+234) 908 8971301
               </p>
               <p className="text-sm text-white/55">
-                invest-trustltd.com
+                investtrustasset.com
               </p>
             </div>
 
@@ -98,9 +98,9 @@ export function Footer() {
                 Office Address
               </p>
               <p className="text-sm text-white/55 leading-relaxed">
-                7a Babatunde Jose Street, off<br />
-                Ademola Adetokunbo Street,<br />
-                Victoria Island, Lagos.
+                8/10 Broad St, Marina Rd,<br />
+                Lagos Island, Lagos 101001,<br />
+                Lagos.
               </p>
             </div>
           </div>

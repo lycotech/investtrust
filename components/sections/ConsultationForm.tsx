@@ -22,7 +22,7 @@ const assetRanges = [
   "Prefer not to disclose",
 ];
 
-const meetingPreferences = ["Video Call", "Phone Call", "In-Person (Victoria Island, Lagos)"];
+const meetingPreferences = ["Video Call", "Phone Call", "In-Person (Lagos Island, Lagos)"];
 
 const timeSlots = [
   "Morning (9am – 12pm)",

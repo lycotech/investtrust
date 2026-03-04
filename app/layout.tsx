@@ -100,24 +100,25 @@ const organizationSchema = {
     "Invest Trust Asset Management is an independent investment management firm committed to delivering sustainable, risk-managed returns.",
   serviceType: "Asset Management",
   areaServed: "Worldwide",
-  email: "info@invest-trustltd.com",
+  email: "info@investtrustasset.com",
   telephone: "+2349088971301",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "7a Babatunde Jose Street, off Ademola Adetokunbo Street",
-    addressLocality: "Victoria Island",
+    streetAddress: "8/10 Broad St, Marina Rd",
+    addressLocality: "Lagos Island",
     addressRegion: "Lagos",
+    postalCode: "101001",
     addressCountry: "NG",
   },
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer service",
     telephone: "+2349088971301",
-    email: "info@invest-trustltd.com",
+    email: "info@investtrustasset.com",
     availableLanguage: "English",
   },
   sameAs: [
-    "https://invest-trustltd.com",
+    "https://investtrustasset.com",
   ],
 };
 

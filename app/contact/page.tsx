@@ -19,11 +19,11 @@ export const metadata: Metadata = {
 const officeLocations = [
   {
     city: "Headquarters",
-    address: "7a Babatunde Jose Street, off",
-    cityState: "Ademola Adetokunbo Street, Victoria Island",
+    address: "8/10 Broad St, Marina Rd",
+    cityState: "Lagos Island, Lagos 101001",
     country: "Lagos, Nigeria",
     phone: "(+234) 908 8971301",
-    email: "info@invest-trustltd.com",
+    email: "info@investtrustasset.com",
     primary: true,
   },
 ];
@@ -150,7 +150,7 @@ export default function ContactPage() {
                     For institutional mandates, pension fund requirements, or large private client
                     inquiries, please contact us directly at{" "}
                     <span className="text-sovereign dark:text-sovereign-300 font-medium">
-                      info@invest-trustltd.com
+                      info@investtrustasset.com
                     </span>
                   </p>
                 </div>
