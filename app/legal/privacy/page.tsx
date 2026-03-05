@@ -69,8 +69,8 @@ export default function PrivacyPage() {
             <h2>7. Contact</h2>
             <p>
               For privacy-related enquiries, contact our Data Protection Officer at info@investtrustasset.com or
-              write to: Data Protection Officer, Invest Trust Asset Management, 8/10 Broad St, Marina Rd,
-              Lagos Island, Lagos 101001, Lagos, Nigeria.
+              write to: Data Protection Officer, Invest Trust Asset Management, 18th floor,
+              8/10 Broad St, Marina Rd, Lagos Island, Lagos, Nigeria.
             </p>
           </div>
         </AnimatedSection>

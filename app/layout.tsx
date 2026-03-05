@@ -104,10 +104,9 @@ const organizationSchema = {
   telephone: "+2349088971301",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "8/10 Broad St, Marina Rd",
+    streetAddress: "18th floor, 8/10 Broad St, Marina Rd",
     addressLocality: "Lagos Island",
     addressRegion: "Lagos",
-    postalCode: "101001",
     addressCountry: "NG",
   },
   contactPoint: {

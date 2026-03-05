@@ -19,9 +19,9 @@ export const metadata: Metadata = {
 const officeLocations = [
   {
     city: "Headquarters",
-    address: "8/10 Broad St, Marina Rd",
-    cityState: "Lagos Island, Lagos 101001",
-    country: "Lagos, Nigeria",
+    address: "18th floor, 8/10 Broad St, Marina Rd",
+    cityState: "Lagos Island, Lagos",
+    country: "Nigeria",
     phone: "(+234) 908 8971301",
     email: "info@investtrustasset.com",
     primary: true,

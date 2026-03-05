@@ -98,9 +98,10 @@ export function Footer() {
                 Office Address
               </p>
               <p className="text-sm text-white/55 leading-relaxed">
+                18th floor,<br />
                 8/10 Broad St, Marina Rd,<br />
-                Lagos Island, Lagos 101001,<br />
-                Lagos.
+                Lagos Island, Lagos,<br />
+                Nigeria.
               </p>
             </div>
           </div>
